@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* ── GLOBAL ── */
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 32px;
+    cursor: pointer;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* ── HEADER ── */
+
+header {
+    background-color: #1f2937;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #f9faf8;
+}
+
+/* ── HERO ── */
+
+.hero {
+    background-color: #1f2937;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 0;
+    gap: 32px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* ── INFO ── */
+
+.info .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0;
+    gap: 32px;
+}
+
+.info h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+
+.cards {
+    display: flex;
+    gap: 50px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 150px;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #3882f6;
+    border-radius: 6px;
+}
+
+.card p {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ── QUOTE ── */
+
+.quote {
+    background-color: #e5e7eb;
+}
+
+.quote .container {
+    padding: 80px 0;
+}
+
+.quote blockquote p {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
+
+.author {
+    display: block;
+    text-align: right;
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 16px;
+}
+
+/* ── CTA ── */
+
+.cta .container {
+    padding: 48px 0;
+}
+
+.cta-container {
+    background-color: #3882f6;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+    color: white;
+    width: 100%
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cta-text h2 {
+    font-weight: 900;
+    color: white;
+}
+
+.cta-text p {
+    color: white;
+}
+
+.cta-sign-up {
+    border: 2px solid white;
+    flex-shrink: 0;
+}
+
+/* ── FOOTER ── */
+
+footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 24px 0;
+}
